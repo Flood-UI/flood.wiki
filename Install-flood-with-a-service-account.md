@@ -47,4 +47,4 @@ WantedBy=multi-user.target
 # systemctl start flood.service
 ```
 
-Original author: [noraj1337](https://github.com/noraj1337)
+Compiled in the [AUR](https://aur.archlinux.org/packages/flood-git), original author: [noraj1337](https://github.com/noraj1337)
