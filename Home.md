@@ -1,6 +1,5 @@
-Welcome to the flood wiki!
+Welcome to the Flood wiki!
 
-Here some examples:
-
+Pages:
 + [[Config examples|Config-examples]]
-+ [[Install flood with a service account|Install-flood-with-a-service-account]]
++ [[Install Flood with a service account|Install-flood-with-a-service-account]]
