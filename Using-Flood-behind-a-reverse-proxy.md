@@ -1,0 +1,16 @@
+In order to use Flood behind a reverse proxy, you must be sure to forward all routes to Flood's node server.
+
+In the following configuration examples, Flood is running at `127.0.0.1:3000`, and you would like to serve the Flood app at `/flood`.
+
+Your nginx config should contain these rules:
+```nginx
+location /flood {
+  rewrite ^/flood/(.*) /$1 break;
+  proxy_pass http://127.0.0.1:3000;
+}
+```
+
+And your Flood config should contain the following values:
+```javascript
+baseURI: '/flood'
+```
