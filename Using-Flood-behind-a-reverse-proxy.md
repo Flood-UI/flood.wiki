@@ -4,9 +4,8 @@ In the following configuration examples, let's assume Flood is running at `127.0
 
 Your nginx config should contain these rules:
 ```nginx
-location /flood {
-  rewrite ^/flood/(.*) /$1 break;
-  proxy_pass http://127.0.0.1:3000;
+location /flood/ {
+  proxy_pass http://127.0.0.1:3000/;
 }
 ```
 
