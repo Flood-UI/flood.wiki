@@ -13,6 +13,7 @@ This example is given for ArchLinux or derivated, others distros may adjust some
 
 ```
 # useradd -m flood
+# passwd flood
 ```
 
 + Install flood in `/srv/flood`:
@@ -22,9 +23,10 @@ This example is given for ArchLinux or derivated, others distros may adjust some
 # git clone https://github.com/jfurrow/flood.git flood
 # chown -R flood:flood /srv/flood
 # cd /srv/flood
-# npm install --production
+# su flood
 ```
 
++ Follow [Compiling assets and starting the server](https://github.com/jfurrow/flood#compiling-assets-and-starting-the-server)
 + Create the file `/etc/systemd/system/flood.service`:
 
 ```
@@ -34,7 +36,7 @@ After=network.target
 
 [Service]
 WorkingDirectory=/srv/flood
-ExecStart=/usr/bin/npm start --production /srv/flood
+ExecStart=/usr/bin/npm start /srv/flood
 User=flood
 
 [Install]
