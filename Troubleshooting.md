@@ -14,3 +14,66 @@ Fix:
 + `npm run build`
 
 See [Issue 533](https://github.com/jfurrow/flood/issues/533).
+
+## module build version
+
+Example:
+
+```
+$ npm start
+
+> flood@1.0.0 start /srv/flood
+> node server/bin/start.js
+
+Failed to start web server:
+Error: The module '/srv/flood/node_modules/argon2/build/Release/argon2.node'
+was compiled against a different Node.js version using
+NODE_MODULE_VERSION 57. This version of Node.js requires
+NODE_MODULE_VERSION 59. Please try re-compiling or re-installing
+the module (for instance, using `npm rebuild` or `npm install`).
+npm ERR! code ELIFECYCLE
+npm ERR! errno 1
+npm ERR! flood@1.0.0 start: `node server/bin/start.js`
+npm ERR! Exit status 1
+npm ERR!
+npm ERR! Failed at the flood@1.0.0 start script.
+npm ERR! This is probably not a problem with npm. There is likely additional logging output above.
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     /home/flood/.npm/_logs/2017-11-26T23_43_14_556Z-debug.log
+```
+
+Another example:
+
+```
+$ npm start
+
+> flood@1.0.0 start /srv/flood
+> node server/bin/start.js
+
+Failed to start web server:
+Error: The module '/srv/flood/node_modules/bcrypt/lib/binding/bcrypt_lib.node'
+was compiled against a different Node.js version using
+NODE_MODULE_VERSION 57. This version of Node.js requires
+NODE_MODULE_VERSION 59. Please try re-compiling or re-installing
+the module (for instance, using `npm rebuild` or `npm install`).
+npm ERR! code ELIFECYCLE
+npm ERR! errno 1
+npm ERR! flood@1.0.0 start: `node server/bin/start.js`
+npm ERR! Exit status 1
+npm ERR!
+npm ERR! Failed at the flood@1.0.0 start script.
+npm ERR! This is probably not a problem with npm. There is likely additional logging output above.
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     /home/flood/.npm/_logs/2017-11-26T23_59_08_444Z-debug.log
+```
+
+Fix:
++ `npm rebuild -a`
++ `npm run build`
+
+If not working try this:
++ `rm -rf node_modules`
++ `npm i`
++ `npm run build`
