@@ -77,3 +77,9 @@ If not working try this:
 + `rm -rf node_modules`
 + `npm i`
 + `npm run build`
+
+## stuck after log in
+
+See flood logs or check `systemctl status flood` if installed as a service.
+
+If you get a line like `npm[10172]: Connection refused at 127.0.0.1:5005. Check these values in config.js and ensure that rTorrent is running.` that means that rTorrent is not running. So start it back.
