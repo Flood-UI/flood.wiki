@@ -83,3 +83,9 @@ If not working try this:
 See flood logs or check `systemctl status flood` if installed as a service.
 
 If you get a line like `npm[10172]: Connection refused at 127.0.0.1:5005. Check these values in config.js and ensure that rTorrent is running.` that means that rTorrent is not running. So start it back.
+
+### Can't access web UI even though Flood starts correctly
+
+If you are running Flood on a host other than your local machine, change the `floodServerHost` key in `config.js` to listen on all interfaces:
+
+`floodServerHost: '0.0.0.0'`
