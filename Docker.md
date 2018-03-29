@@ -19,7 +19,11 @@ Where:
 + `$h_port` is the host port, the one that will be exposed
 + `$c_port` is the container port
 
-Example: `$ docker run --name rtorrent-flood -e RTORRENT_SCGI_HOST=127.0.0.1 -p 80:3000 rtorrent-flood`.
+Example: 
+
+```
+$ docker run --name rtorrent-flood -e RTORRENT_SCGI_HOST=127.0.0.1 -p 80:3000 rtorrent-flood
+```
 
 ## Configuration
 
