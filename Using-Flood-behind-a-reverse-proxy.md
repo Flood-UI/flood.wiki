@@ -13,3 +13,5 @@ And your Flood config should contain the following values:
 ```javascript
 baseURI: '/flood'
 ```
+
+Be sure to compile static assets after changing the `baseURI` configuration option.
