@@ -27,7 +27,7 @@ Now, let's assume Flood is running at `127.0.0.1:3000`, and that you would like 
 Your nginx config should contain these rules:
 ```nginx
 location / {
-  proxy_pass http://127.0.0.1:3000/;
+  proxy_pass http://127.0.0.1:3000;
 }
 ```
 
