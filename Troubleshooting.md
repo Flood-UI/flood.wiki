@@ -93,3 +93,13 @@ If you are running Flood on a host other than your local machine, change the `fl
 ### I modified baseURI, it's not working anymore.
 
 Each time you modify `baseURI` in `config.js` you need to recompile assets (`npm run build`). To be sure follow the *Updating* procedure each time you modify the `config.js` file.
+
+### node-gyp with sudo not working
+
+Since #523 [node-gyp](https://www.npmjs.com/package/node-gyp) is needed. **IF** you need `sudo`, use `sudo npm i --unsafe-perm` (see [here](https://github.com/nodejs/node-gyp/issues/454) for why `--unsafe-perm`) else installation will fail. If you dont need sudo just use `npm i` as usual.
+
+The best is to install flood somewhere you have read/write permissions and never use sudo.
+
+### My system use python3 as default
+
+If your system use python3 as default you will need to install python2 and use `npm i --python="/usr/bin/python2"`.
