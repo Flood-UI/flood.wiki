@@ -89,3 +89,7 @@ If you get a line like `npm[10172]: Connection refused at 127.0.0.1:5005. Check 
 If you are running Flood on a host other than your local machine, change the `floodServerHost` key in `config.js` to listen on all interfaces:
 
 `floodServerHost: '0.0.0.0'`
+
+### I modified baseURI, it's not working anymore.
+
+Each time you modify `baseURI` in `config.js` you need to recompile assets (`npm run build`). To be sure follow the *Updating* procedure each time you modify the `config.js` file.
