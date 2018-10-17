@@ -23,14 +23,13 @@ This document will use a Ubuntu 18.04 machine with Docker 18.06.1-ce installed.
 2. Change to the directory and build the docker image.
 	```
     $ cd /path/to/flood
-    $ docker build -t flood-github .
+    # docker build -t flood-github .
     ```
     > Note: Do not forget the "." as it tells docker where the Dockerfile located in. In the progress of building, you might get error message. Don't worry as it doesn't affect the final build.
+    > Note: You might need/want to `sudo` to run docker depending on your installation.
 
 3. Create container form the image just created
-	> Note: you may need `sudo` to run docker depending on your installation.
-
-	```
+    ```
     # docker run --name <name> -e <env_var>=<value> -p <host_port>:3000 -v <path_to_data>:/data flood-github
     ```
     ##### Paramater
@@ -45,7 +44,7 @@ This document will use a Ubuntu 18.04 machine with Docker 18.06.1-ce installed.
     ##### Example
     ```
     # docker run --name flood-standalone \
-    	-e FLOOD_SECRET=$(openssl rand -hex 32) \
+        -e FLOOD_SECRET=$(openssl rand -hex 32) \
         -v /path/to/flood/data:/data \
         -p 80:3000 flood
     ```
