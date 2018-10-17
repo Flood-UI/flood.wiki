@@ -36,7 +36,7 @@ This document will use a Ubuntu 18.04 machine with Docker 18.06.1-ce installed.
     name             | discription
     ---              |---
     \<name>          | The name for the container (optional)
-    \<env_var>       | [Environmental Variable Name](#Environmental-Variables)
+    \<env_var>       | [Environmental Variable Name](#environmental-variables)
     \<value>         | Value for named Environmental Variable
     \<host_port>     | Port number to be exposed to host, possibly the Internet also
     \<path_to_data>  | A directory for saving your flood's data
