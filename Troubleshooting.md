@@ -96,7 +96,7 @@ Each time you modify `baseURI` in `config.js` you need to recompile assets (`npm
 
 ### node-gyp with sudo not working
 
-Since #523 [node-gyp](https://www.npmjs.com/package/node-gyp) is needed. **IF** you need `sudo`, use `sudo npm i --unsafe-perm` (see [here](https://github.com/nodejs/node-gyp/issues/454) for why `--unsafe-perm`) else installation will fail. If you dont need sudo just use `npm i` as usual.
+Since #523 [node-gyp](https://www.npmjs.com/package/node-gyp) is needed. **If** you understand the security implications of running any command with `sudo`, and you are _absolutely certain_ you need `sudo`, use `sudo npm i --unsafe-perm` (see [here](https://github.com/nodejs/node-gyp/issues/454) for why `--unsafe-perm`) else installation will fail. If you don't need sudo just use `npm i` as usual.
 
 The best is to install flood somewhere you have read/write permissions and never use sudo.
 
