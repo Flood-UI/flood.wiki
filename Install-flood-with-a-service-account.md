@@ -97,4 +97,4 @@ WantedBy=multi-user.target
 # systemctl start flood.service
 ```
 
-original author: [noraj1337](https://github.com/noraj1337)
+original author: [noraj](https://github.com/noraj)
