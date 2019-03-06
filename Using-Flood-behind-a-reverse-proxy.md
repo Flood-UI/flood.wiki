@@ -35,3 +35,7 @@ And your Flood config should contain the following values:
 ```javascript
 baseURI: '/'
 ```
+
+# ArchLinux - Install rTorrent, Flood and SFTP
+
+https://rawsec.ml/en/archlinux-install-rtorrent-flood-sftp/
