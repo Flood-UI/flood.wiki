@@ -1,3 +1,7 @@
+# ArchLinux - Install rTorrent, Flood and SFTP
+
+https://rawsec.ml/en/archlinux-install-rtorrent-flood-sftp/
+
 # ArchLinux - system nodejs
 
 This example is given for ArchLinux or derivated, others distros may adjust some commands.
