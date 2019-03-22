@@ -10,7 +10,7 @@ Node Sass could not find a binding for your current environment: Linux 64-bit wi
 ```
 
 Fix:
-+ `npm update nod-sass`
++ `npm update node-sass`
 + `npm run build`
 
 See [Issue 533](https://github.com/jfurrow/flood/issues/533).
