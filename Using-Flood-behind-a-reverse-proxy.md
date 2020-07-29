@@ -36,6 +36,20 @@ And your Flood config should contain the following values:
 baseURI: '/'
 ```
 
+## Disable buffering
+
+In both cases, in order to pass on the events from the event-stream, the request should not be buffered. You can disable buffering in nginx by adding these lines in your `location` block:
+
+```nginx
+proxy_set_header Connection '';
+proxy_http_version 1.1;
+chunked_transfer_encoding off;
+proxy_buffering off;
+proxy_cache off;
+```
+
+Note that these are only strictly required for the event stream, so if it poses problems you can set it only for the `/api/` location.
+
 # ArchLinux - Install rTorrent, Flood and SFTP
 
 https://rawsec.ml/en/archlinux-install-rtorrent-flood-sftp/
