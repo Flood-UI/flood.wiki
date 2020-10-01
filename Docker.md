@@ -23,7 +23,7 @@ This document will use an Ubuntu 18.04 machine with Docker 18.06.1-ce installed.
 2. Change to the directory and build the docker image.
     ```
     $ cd /path/to/flood
-    # docker build -t flood-github .
+    # docker build --network=host -t flood-github .
     ```
     > Note: Do not forget the "." as it tells docker where the Dockerfile located. In the progress of building, you might get error messages. Don't worry as they will not affect the final build.
     
